@@ -3,7 +3,8 @@
 算法：SHA-256
 
 【包内文件】
-1b768c5f1b6a310253620d4ba1ec7ce9182d4220966d031841a55dfa8882485b  4083  九方原创作品权属声明.txt
+2a70976ad39284e8f6aee04f60ff4394cb7802bd8c99cd7536fc76c533f03688  4929  九方原创作品权属声明.txt
+4bed7d6da6883dfec011de17cbb85ce54b1a1aebab5fb3eb90ed543b8d3a234d  1094  存证说明.txt
 4ffaab6c874582655bc86f69be4abe3cdbc3763a07af4dac497b7095ae4717e3  9345  作品/国歌文书/anthem_ledger.md
 db0ea4032db0b15427964d9a37efa4bac4a9a9a95d1168174513f239208bfa65  5901  作品/国歌文书/anthem_reference_taste.md
 851a2178c685e3a52f58b1a4ec72490dac6a9e27fef1fdb60484de19b594a405  7288  作品/国歌文书/anthem_v10_branch2_spec.md
@@ -89,3 +90,7 @@ ad424f281b885b58338cb06fd25f0dff12169d59852e10c1f720699e2c3b3ec3  4902705  your_
 81b5a6c02617830c1a31251feac0bfbeb85c80d9023630547f0f1d2abab0e4ce  47818224  your_files/国歌第十版（4）-5.1.m4a
 40c152b384b58a21e8c7d9d05d57880d6e78ff4d452e6f90d98a0007c3a4536e  24002395  your_files/国歌第十版（4）.mp3
 音频登记共 61 件
+
+【版本记录】
+初版清单生成日期：2026-12-28，清单自身 SHA-256：3809f1bd7d4cb60a8a3c4e7ac970f7f01a6fb5f6070f76550646e4914a66770d，已以 OpenTimestamps 锚定。
+增补日期：2026-12-28。增补原因：依著作权人九方南宫指令，权属声明增补禁止他人注册登记条款，存证说明同步增补记录，受影响文件哈希重新登记，本清单形成版本链，重新锚定时间戳。
