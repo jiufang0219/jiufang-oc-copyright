@@ -199,6 +199,6 @@
 
 <div align="center">
 
-<img src="images/copyright-center-logo.svg" alt="九方中央版权中心" width="520">
+<img src="images/copyright-center-logo.svg" alt="九方中央版权中心" width="360">
 
 </div>
