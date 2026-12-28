@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/emblem.svg" alt="九方中央共和国国徽" width="360">
+<img src="images/emblem.svg" alt="九方中央共和国国徽" width="260">
 
 # 九方原创作品存证
 
