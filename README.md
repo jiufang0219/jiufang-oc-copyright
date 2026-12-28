@@ -4,9 +4,7 @@
 
 九方世界观原创设定公开存证
 
-著作权人：九方南宫
-----
-存证日期：公元2026年12月28日（九方七年）
+著作权人：九方南宫　｜　存证日期：公元2026年12月28日（九方七年）
 
 © 2026 九方南宫，保留所有权利
 
@@ -139,6 +137,6 @@
 
 <div align="center">
 
-<!-- 九方中央版权中心横版Logo图片链接预留位置 -->
+<img src="https://archive.org/download/jiufang-oc-originality-evidence-2026/%E4%B9%9D%E6%96%B9%E4%B8%AD%E5%A4%AE%E7%89%88%E6%9D%83%E4%B8%AD%E5%BF%83-Logo-%E6%A8%AA%E7%89%88.png" alt="九方中央版权中心" width="520">
 
 </div>
