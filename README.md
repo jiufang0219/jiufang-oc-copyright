@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/jiufang-emblem-transparent.svg" alt="九方中央共和国国徽" width="360">
+<img src="https://archive.org/download/jiufang-oc-originality-evidence-2026/%E4%B9%9D%E6%96%B9%E4%B8%AD%E5%A4%AE%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%BE%BD-%E9%80%8F%E6%98%8E%E5%BA%95-10K.png" alt="九方中央共和国国徽" width="360">
 
 # 九方原创作品存证
 
@@ -143,12 +143,14 @@
 | 九方OC世界观标志（未命名五星环海） | 世界观标志一件，暂不命名、暂不指定用途，待日后命名；本体存于存证包与互联网档案馆条目，本仓库以公开哈希清单固定其指纹 |
 | 国歌各版最终版清单.txt | 逐版登记国歌第一版至第十版各版最终版之文件名、格式、时长、大小与 SHA-256 哈希，第五版附总谱，第十版立体声与 5.1 双格式 |
 
+| 10K版图片与登记证书 | 公元2026年12月29日增补：九方星耀生成的九方OC图片23件迭代至10K（长边10240像素，含九方中央版权中心原创作品登记证书10K版）入存证包作品/10K版/，登记证书普通清晰度当前版入作品/设定文书/；旧清晰度版本全部保留原样；本体存于存证包与互联网档案馆条目，本仓库以公开哈希清单固定其指纹 |
+
 图片二进制本体存于存证包与互联网档案馆条目，本仓库以公开哈希清单固定其指纹。
 
 《MANIFEST-哈希清单》自身 SHA-256 为：
 
 ```text
-ef50b8775609bc47d70f8fc3a91eab3d74a137b2755f684b9db5f3bad9ba8d2d
+3e90e35517498c2d434294434e225b37091baa3a33092653118959e43b0acca2
 ```
 
 ---
@@ -173,6 +175,6 @@ ef50b8775609bc47d70f8fc3a91eab3d74a137b2755f684b9db5f3bad9ba8d2d
 
 <div align="center">
 
-<img src="https://archive.org/download/jiufang-oc-originality-evidence-2026/%E4%B9%9D%E6%96%B9%E4%B8%AD%E5%A4%AE%E7%89%88%E6%9D%83%E4%B8%AD%E5%BF%83-Logo-%E6%A8%AA%E7%89%88.png" alt="九方中央版权中心" width="520">
+<img src="https://archive.org/download/jiufang-oc-originality-evidence-2026/%E4%B9%9D%E6%96%B9%E4%B8%AD%E5%A4%AE%E7%89%88%E6%9D%83%E4%B8%AD%E5%BF%83-Logo-%E6%A8%AA%E7%89%88-10K.png" alt="九方中央版权中心" width="520">
 
 </div>
