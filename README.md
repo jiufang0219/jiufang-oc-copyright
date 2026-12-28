@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://archive.org/download/jiufang-oc-originality-evidence-2026/%E4%B9%9D%E6%96%B9%E4%B8%AD%E5%A4%AE%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%BE%BD-%E9%80%8F%E6%98%8E%E5%BA%95-10K.png" alt="九方中央共和国国徽" width="360">
+<img src="images/emblem.svg" alt="九方中央共和国国徽" width="360">
 
 # 九方原创作品存证
 
@@ -190,6 +190,6 @@
 
 <div align="center">
 
-<img src="https://archive.org/download/jiufang-oc-originality-evidence-2026/%E4%B9%9D%E6%96%B9%E4%B8%AD%E5%A4%AE%E7%89%88%E6%9D%83%E4%B8%AD%E5%BF%83-Logo-%E6%A8%AA%E7%89%88-10K.png" alt="九方中央版权中心" width="520">
+<img src="images/copyright-center-logo.svg" alt="九方中央版权中心" width="520">
 
 </div>
