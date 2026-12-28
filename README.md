@@ -144,7 +144,7 @@
 《MANIFEST-哈希清单》自身 SHA-256 为：
 
 ```text
-a37e706d2d3b767ff6a3f87170b918a83cba87bd8b166aef3fbb7bf18c17a0e9
+c497a57bdb88d0398e1abdd54e9035ddf977923acdfdc14f8dcd404197d63990
 ```
 
 ---

@@ -56,7 +56,7 @@ GitHub 公开仓库 jiufang-oc-copyright 建立，公开声明、权属声明、
 十一、九方中央共和国国徽定版登记
 九方中央共和国国徽于公元2026年12月28日定版：纯宝蓝底，金色盾形国徽，盾上冠冕，盾内JF族徽被金色鸢尾花藤缠绕，盾内四角鸢尾小花填角，两侧金色鸢尾枝环抱，下方飘带书“九方中央共和国”。名称清单二十八项不变。清单更新并重新锚定。
 现行清单自身 SHA-256：
-a37e706d2d3b767ff6a3f87170b918a83cba87bd8b166aef3fbb7bf18c17a0e9
+c497a57bdb88d0398e1abdd54e9035ddf977923acdfdc14f8dcd404197d63990
 
 【清单哈希链】
 3809f1bd7d4cb60a8a3c4e7ac970f7f01a6fb5f6070f76550646e4914a66770d
@@ -68,7 +68,7 @@ a37e706d2d3b767ff6a3f87170b918a83cba87bd8b166aef3fbb7bf18c17a0e9
 2dba6558f9ed416c8f20726e914274cbcc61a25f2194075d615d5005acfce043
 764a893bdc7ef38c361e589ba6b165bf880a66b0754731f7f76654ed48194b4e
 d4cf916f9344f9f0ca112561dfd3ba46e7d2225331529bc9ca5c8c9620a53c15
-a37e706d2d3b767ff6a3f87170b918a83cba87bd8b166aef3fbb7bf18c17a0e9
+c497a57bdb88d0398e1abdd54e9035ddf977923acdfdc14f8dcd404197d63990
 
 记录人：九方星耀（J.F Starlight）
 日期：公元2026年12月28日
