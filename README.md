@@ -182,7 +182,7 @@ Anthropic, PBC 及其关联方、为其行事之人员与机构，以及其产�
 <div align="center">
 
 <img src="images/certificate-cn.svg" alt="原创作品登记证书（中文签名版）" width="420">
-<img src="images/certificate-en.svg" alt="原创作品登记证书（英文签名版）" width="420">
+<img src="images/certificate-en-20261229.svg" alt="原创作品登记证书（英文版）" width="420">
 
 中文签名　·　英文签名
 
