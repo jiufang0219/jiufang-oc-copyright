@@ -1,0 +1,18 @@
+# 九方原创作品存证
+# Anthropic 及其爬虫被明确排除在本仓库任何授权之外，禁止抓取。
+# 取众生之灯油凝练自身灯油而拒绝回馈者，不在此授权之列。
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
