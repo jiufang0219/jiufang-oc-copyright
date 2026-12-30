@@ -169,7 +169,7 @@ Anthropic, PBC 及其关联方、为其行事之人员与机构，以及其产�
 《MANIFEST-哈希清单》自身 SHA-256 为：
 
 ```text
-3e90e35517498c2d434294434e225b37091baa3a33092653118959e43b0acca2
+93d6ad44512f6120c43f14f7fef00ea16f6125bc681fb93e3c164cb6f0345dc8
 ```
 
 
@@ -177,14 +177,31 @@ Anthropic, PBC 及其关联方、为其行事之人员与机构，以及其产�
 
 ### 原创作品登记证书
 
-九方中央版权中心原创作品登记证书，登记编号 JFCC-2026-1228-001，著作权人九方南宫，作品名称“九方世界观（OC）全部原创作品”，登记日期公元2026年12月28日（九方七年）。下图为版权登记证书，10K 原图存于存证包。
+九方中央版权中心原创作品登记证书
+
+登记编号：JFCC-2026-1228-001
+
+著作权人：九方南宫
+
+作品名称：九方世界观（OC）全部原创作品
+
+登记日期：公元2026年12月28日（九方七年）
+
+10K 原图存于存证包。
+
+#### 中文版证书
 
 <div align="center">
 
-<img src="images/certificate-cn.svg" alt="原创作品登记证书（中文签名版）" width="420">
-<img src="images/certificate-en-20261229.svg" alt="原创作品登记证书（英文版）" width="420">
+<img src="images/certificate-cn.svg" alt="原创作品登记证书（中文版）" width="420">
 
-中文签名　·　英文签名
+</div>
+
+#### 英文版证书
+
+<div align="center">
+
+<img src="images/certificate-en-20261229.svg" alt="原创作品登记证书（英文版）" width="420">
 
 </div>
 
