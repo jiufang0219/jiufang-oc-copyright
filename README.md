@@ -710,7 +710,7 @@ OpenTimestamps 时间戳证明。
 《MANIFEST-哈希清单》自身 SHA-256 为：
 
 ```text
-a768d3e2327606b5286a767d34b16da90cbb8760bf3acea441ef35a69041e4de
+8929f7cd71f7d77d8b41d6d36607aec59f52a3f73775c13f66a885b4545ce287
 ```
 
 ### 原创作品登记证书
